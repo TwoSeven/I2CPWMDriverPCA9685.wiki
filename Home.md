@@ -6,12 +6,12 @@ A C# class library and example code for Windows 10 IoT Core or Windows Universal
 
 ## PCA9685 features
 
-• 16 individually controlled channels.
-• 12bit (4096 steps) registers both for on and off time.
-• 1MHz fast I2C bus interface with 30mA high drive capability on SDA output for driving high capacitive buses.
-• 40 KHz to ~1500+ KHz PWM frequency for all LEDs with internal 25MHz oscillator.
-• Operating power supply voltage range of 2.3 V to 5.5 V.
-• Six hardware address pins allow up to 62 devices on the same bus with 16 channels per device (total of 992 outputs).
+* 16 individually controlled channels.
+* 12bit (4096 steps) registers both for on and off time.
+* 1MHz fast I2C bus interface with 30mA high drive capability on SDA output for driving high capacitive buses.
+* 40 KHz to ~1500+ KHz PWM frequency for all LEDs with internal 25MHz oscillator.
+* Operating power supply voltage range of 2.3 V to 5.5 V.
+* Six hardware address pins allow up to 62 devices on the same bus with 16 channels per device (total of 992 outputs).
 
 ## Helpful resources
 
