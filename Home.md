@@ -1,6 +1,12 @@
 Welcome to the I2CPWMDriverPCA9685 wiki!
 
-The following is a "quick start" guide to show how to use the class.
+## Helpful resources
+
+* A breakout board for the PCA9685 - https://www.adafruit.com/product/815
+
+## Quick Start
+
+The following is a minimal "quick start" guide to show how to use the class.  There are more complex examples, including some servo control related examples, in the project source code.
 
 **Step 1**: Create a private field to store the object reference:
 
