@@ -28,5 +28,5 @@ Step 2: Initialize the object and set the PWM frequency:
 
 Step 3: Output a PWM signal to one or more channels:
 
-    // Set PWM output to 10% on all channels.
+    // Set PWM output to 20% on all channels.
     _PWMDriver1.SetDutyCycle(I2CPWMDriverPCA9685.PwmChannel.ALL, 20); 
