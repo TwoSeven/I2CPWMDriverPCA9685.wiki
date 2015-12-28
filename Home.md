@@ -2,14 +2,14 @@ Welcome to the I2CPWMDriverPCA9685 wiki!
 
 The following is a "quick start" guide to show how to use the class.
 
-Step 1: Create a private field to store the object reference:
+**Step 1**: Create a private field to store the object reference:
 
     /// <summary>
     /// The PWMDriver module #1 instance reference.
     /// </summary>
     private TwoSeven.IoT.ExpansionModule.I2CPWMDriverPCA9685 _PWMDriver1;
 
-Step 2: Initialize the object and set the PWM frequency:
+**Step 2**: Initialize the object and set the PWM frequency:
 
     try
     {
@@ -26,7 +26,7 @@ Step 2: Initialize the object and set the PWM frequency:
         // LogStatus("ERROR: Failed to initialize the PWM Driver module 1: " + ex.Message);
     }
 
-Step 3: Output a PWM signal to one or more channels:
+**Step 3**: Output a PWM signal to one or more channels:
 
     // Set PWM output to 20% on all channels.
     _PWMDriver1.SetDutyCycle(I2CPWMDriverPCA9685.PwmChannel.ALL, 20); 
